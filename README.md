@@ -410,6 +410,6 @@ AI for food rescue · QR pickup · Dynamic pricing · Green impact dashboard
 
 <br />
 
-Made with React, Vite and Tailwind CSS.
+Made by Trần Dương Gia Bảo.
 
 </div>
